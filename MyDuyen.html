@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Báo Tường Lớp 12 - Mỹ Duyên</title>
+    <link href="https://fonts.googleapis.com/css2?family=Charm:wght@400;700&family=Mali:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --main-purple: #7b2cbf; /* Màu tím đặc trưng của Mỹ Duyên */
+            --light-purple: #f3e5f5;
+            --border-color: #9d4edd;
+            --bg-page: #f8f0fc;
+            --white: #ffffff;
+        }
+
+        body {
+            background-color: var(--bg-page);
+            font-family: 'Mali', cursive;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .bao-tuong {
+            max-width: 850px;
+            width: 100%;
+            background: var(--white);
+            border: 10px double var(--main-purple);
+            border-radius: 20px;
+            box-shadow: 0 0 30px rgba(123, 44, 191, 0.2);
+            position: relative;
+            padding-bottom: 40px;
+        }
+
+        /* Trang trí góc phù hợp với sở thích nấu ăn */
+        .bao-tuong::before { content: "🍳"; font-size: 50px; position: absolute; top: -20px; left: -20px; }
+        .bao-tuong::after { content: "🎨"; font-size: 50px; position: absolute; bottom: -20px; right: -20px; }
+
+        header {
+            background: linear-gradient(135deg, var(--main-purple), var(--border-color));
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            border-bottom: 5px solid var(--border-color);
+            border-radius: 10px 10px 0 0;
+        }
+
+        header h1 {
+            font-family: 'Charm', cursive;
+            font-size: 3rem;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .subtitle { font-size: 1.2rem; margin-top: 10px; opacity: 0.9; }
+
+        section { padding: 25px; }
+
+        h2 {
+            color: var(--main-purple);
+            border-left: 8px solid var(--main-purple);
+            padding-left: 15px;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            background: var(--light-purple);
+            border-radius: 0 10px 10px 0;
+        }
+
+        .table-container {
+            overflow-x: auto;
+            border: 3px solid var(--main-purple);
+            border-radius: 15px;
+        }
+
+        table { width: 100%; border-collapse: collapse; background: white; }
+        th { background-color: var(--main-purple); color: white; padding: 12px; }
+        td { border: 1px solid var(--light-purple); padding: 10px; text-align: center; font-size: 0.9rem; }
+        tr:nth-child(even) { background-color: #fbf7fd; }
+
+        .box-info {
+            background: #fffaff;
+            border: 2px dashed var(--main-purple);
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 25px;
+        }
+
+        .fb-btn {
+            display: inline-block;
+            background: #1877F2;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+            margin: 20px 0;
+            box-shadow: 0 4px 15px rgba(24, 119, 242, 0.4);
+        }
+
+        .poem-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .poem-item {
+            background: white;
+            border: 1px solid var(--light-purple);
+            border-radius: 15px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .poem-img {
+            width: 100%; height: 180px; object-fit: cover;
+            border-radius: 10px; margin-bottom: 15px;
+            border: 3px solid var(--light-purple);
+        }
+
+        footer { text-align: center; color: var(--main-purple); font-size: 0.9rem; margin-top: 20px; }
+
+        @media (max-width: 600px) { .poem-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+<div class="bao-tuong">
+    <header>
+        <h1>Mỹ Duyên 💜</h1>
+        <div class="subtitle">Lớp 12 - Sáng tạo nội dung & Chinh phục ước mơ</div>
+    </header>
+
+    <section>
+        <h2>📅 Thời Khóa Biểu</h2>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tiết</th>
+                        <th>Thứ 2</th>
+                        <th>Thứ 3</th>
+                        <th>Thứ 4</th>
+                        <th>Thứ 5</th>
+                        <th>Thứ 6</th>
+                        <th>Thứ 7</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>1</td><td>Chào cờ</td><td>Toán</td><td>Ngữ văn</td><td>Anh văn</td><td>Vật lý</td><td>Sinh học</td></tr>
+                    <tr><td>2</td><td>Ngữ văn</td><td>Toán</td><td>Ngữ văn</td><td>Anh văn</td><td>Vật lý</td><td>Sinh học</td></tr>
+                    <tr><td>3</td><td>Ngữ văn</td><td>Hóa học</td><td>Lịch sử</td><td>Địa lý</td><td>Tin học</td><td>GDQP-AN</td></tr>
+                    <tr><td>4</td><td>Toán</td><td>Hóa học</td><td>Lịch sử</td><td>Địa lý</td><td>Tin học</td><td>Sinh hoạt</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section>
+        <h2>🎯 Sở Thích & Định Hướng</h2>
+        <div class="box-info">
+            <p><strong>👩‍🍳 Sở thích:</strong> Nấu những món ăn ngon cho gia đình, nghiên cứu các xu hướng trên mạng xã hội và yêu thích tông màu tím mộng mơ.</p>
+            <p><strong>✨ Định hướng tương lai:</strong> Mỹ Duyên đang nỗ lực hết mình cho mục tiêu trở thành một <b>Digital Marketer</b> chuyên nghiệp hoặc một <b>Content Creator</b> đầy sáng tạo.</p>
+        </div>
+        
+        <center>
+            <a href="https://facebook.com/myduyen" class="fb-btn">💌 Ghé thăm Facebook của mình</a>
+        </center>
+    </section>
+
+    <section>
+        <h2>📜 Góc Sáng Tạo</h2>
+        <div class="poem-grid">
+            <div class="poem-item">
+                <img src="https://images.unsplash.com/photo-1493770348161-369560ae357d?auto=format&fit=crop&w=400" alt="Nấu ăn" class="poem-img">
+                <p style="font-weight: bold; color: var(--main-purple);">Gia Vị Cuộc Sống</p>
+                <p style="font-style: italic; line-height: 1.8;">
+                    "Nêm một chút nắng vào trong bếp
+                    Gói trọn yêu thương gửi mọi người
+                    Lớp 12 dù có bao mệt mỏi
+                    Vẫn giữ trên môi những nụ cười."
+                </p>
+            </div>
+            <div class="poem-item">
+                <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=400" alt="Sáng tạo" class="poem-img">
+                <p style="font-weight: bold; color: var(--main-purple);">Ước Mơ Content</p>
+                <p style="font-style: italic; line-height: 1.8;">
+                    "Viết tiếp trang đời bằng nét vẽ
+                    Sáng tạo không ngừng những ước mơ
+                    Marketer tương lai đầy bản lĩnh
+                    Vươn tới thành công chẳng đợi chờ."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Thiết kế riêng cho Mỹ Duyên - Lớp 12 © 2026</p>
+    </footer>
+</div>
+
+</body>
+</html>
